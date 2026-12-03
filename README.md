@@ -22,6 +22,7 @@ I am looking for roles in data, machine learning, and software.
 
 | Project | What it is |
 | --- | --- |
+| [Chess](https://github.com/Huzi9951/chess-coach) | Browser chess against Stockfish 19, a friend, or the person beside you. The coach stays on the inviter's screen. Live at [huzi9951.github.io/chess-coach](https://huzi9951.github.io/chess-coach/). |
 | [HyperEval](https://github.com/Huzi9951/AI_interview) | Interview app. Job description and resume in, spoken follow-up questions, a coding round, and a written report. Next.js and Groq. |
 | [CardScan AI](https://github.com/Huzi9951/business-card-reader-to-contact) | Photo of a business card to a structured contact. Google Vision for the text, Groq for the fields, Flask on Vercel. |
 | [Customer churn](https://github.com/Huzi9951/DataEngineering_team) | Spark extract, transform, and three models on one pet-club table: logistic regression, random forest, and gradient-boosted trees. Same seed, same split. Modeling notebooks also live in [data-engineering-project-](https://github.com/Huzi9951/data-engineering-project-). |
